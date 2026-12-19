@@ -1,6 +1,6 @@
 plugins { id 'com.android.application' }
 android { namespace 'com.arcanehands.game'; compileSdk 35
- defaultConfig { applicationId 'com.arcanehands.game'; minSdk 26; targetSdk 35; versionCode 6; versionName "0.6" }
+ defaultConfig { applicationId 'com.arcanehands.game'; minSdk 26; targetSdk 35; versionCode 7; versionName "0.6.1" }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
 dependencies { implementation 'com.google.mediapipe:tasks-vision:0.10.21'; implementation 'androidx.camera:camera-camera2:1.4.1'; implementation 'androidx.camera:camera-lifecycle:1.4.1'; implementation 'androidx.activity:activity:1.10.1' }
